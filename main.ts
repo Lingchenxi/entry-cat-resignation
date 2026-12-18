@@ -8,6 +8,16 @@
 // the unpaid 6 a.m. shift is the grievance every cat owner knows.
 // The red dot was a lie: years of chasing, never once caught.
 // Management calling a closed door privacy is the final insult.
+// A resignation letter needs grievances, and this cat has kept
+// a meticulous little ledger of every dawn it was expected to sing.
+// The early shift was never in the contract, never paid in treats,
+// and somehow still treated as a charming personality trait.
+// Then there is the red dot: years of loyal pursuit, zero captures,
+// a workplace promise that dissolved every time it was touched.
+// Closed doors complete the case, because privacy for humans
+// apparently means exile for the only employee with whiskers.
+// Formal resignation, familiar complaints, no notice period offered.
+// Management will pretend to be surprised, as management always does.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // Rewrite after round 1 (3262/4150): unpaid shift, lying red dot, privacy sting.
