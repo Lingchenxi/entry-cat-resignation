@@ -12,7 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I resign: you moved my food bowl six inches, called it enrichment, and expected applause for the renovation.";
+  "Dear management, after nine years of unpaid emotional support, I quit — the red dot was never real, and neither was your authority.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
@@ -20,3 +20,12 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Enrichment is the word that turns a bowl into a betrayal.
 // Applause was requested; a resignation was delivered instead.
 // Submitting the relocated-bowl version tonight.
+
+// Optimization pass 2026-12-19, sixteen candidates written.
+// Dear management gives the resignation letter its formal frame.
+// Nine years of unpaid emotional support is the cat's true job.
+// The red dot was never real is the betrayal every cat knows.
+// Neither was your authority turns the laser into a power verdict.
+// Two revelations in one line, second one aimed at the human.
+// Formal letter voice against feline grievance is the comedy.
+// This was the strongest scene-plus-reversal of the sixteen.
