@@ -12,7 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Dear management, after nine years of unpaid emotional support, I quit — the red dot was never real, and neither was your authority.";
+  "I resign: management closed the bedroom door — the door — and my 3 a.m. protest outside it was ignored by everyone except the dog.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
@@ -29,3 +29,9 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Two revelations in one line, second one aimed at the human.
 // Formal letter voice against feline grievance is the comedy.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// The door, repeated, is cat law in two words.
+// 3 a.m. protest outside it is exact cat behavior.
+// Only the dog noticing adds the final insult.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
